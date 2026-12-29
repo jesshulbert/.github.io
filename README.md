@@ -8,4 +8,7 @@ Data sourced from the International Energy Agency and World Bank.
 Published as part of Energy Trends December 2026
 
 ## Projects
-- [Project name](https://link-to-project) - what you made and your role
+### [SIR Modelling: Uses, Limitations, and Sensitivity](https://link-to-project)
+A group project analysing the effectiveness of SIR modelling underreported epidemics.
+Co-authored alongside Francesca McDonough, Adrian Pang, Caitlin Robertson, Hugo Wells, Rhianna Wilson.  
+My primary focus was on sections 3.3 onwards which looks at how we can apply the underlying equations to real world circumstances, and how assumptions made about a system can affect its sensitivity.
