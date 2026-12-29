@@ -12,3 +12,8 @@ Published as part of Energy Trends December 2026
 A group project analysing the effectiveness of SIR modelling underreported epidemics.
 Co-authored alongside Francesca McDonough, Adrian Pang, Caitlin Robertson, Hugo Wells, Rhianna Wilson.  
 My primary focus was on sections 3.3 onwards which looks at how we can apply the underlying equations to real world circumstances, and how assumptions made about a system can affect its sensitivity.
+
+### [Geyser Eruptions in Yellowstone National Park](Geyser_Eruptions_in_Yellowstone_National_Park.pdf)
+
+
+
