@@ -7,13 +7,4 @@ An article focussed on the security of oil supply in OECD Countries, examining t
 Data sourced from the International Energy Agency and World Bank.
 Published as part of Energy Trends December 2026
 
-## Projects
-### [SIR Modelling: Uses, Limitations, and Sensitivity](SIR_Modelling_Uses_Limitations_Sensitivity.pdf)
-A group project analysing the effectiveness of SIR modelling underreported epidemics.
-Co-authored alongside Francesca McDonough, Adrian Pang, Caitlin Robertson, Hugo Wells, Rhianna Wilson.  
-My primary focus was on sections 3.3 onwards which looks at how we can apply the underlying equations to real world circumstances, and how assumptions made about a system can affect its sensitivity.
-
-### [Geyser Eruptions in Yellowstone National Park](Geyser_Eruptions_Yellowstone_National_Park.pdf)
-
-
 
